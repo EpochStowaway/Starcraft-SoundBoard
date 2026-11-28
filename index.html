@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+    <meta name="theme-color" content="#111820">
+
+    <title>StarCraft Soundboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="./manifest.json">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style"
+        content="black-translucent">
+    <meta name="apple-mobile-web-app-title"
+        content="StarCraft Soundboard">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">STARCRAFT</div>
+    <div class="subtitle">TABLETOP SOUNDBOARD</div>
+</header>
+
+<main>
+
+    <section class="factions">
+
+        <button class="faction active"
+                data-faction="terran">
+            TERRAN
+        </button>
+
+        <button class="faction"
+                data-faction="protoss">
+            PROTOSS
+        </button>
+
+        <button class="faction"
+                data-faction="zerg">
+            ZERG
+        </button>
+
+    </section>
+
+    <section class="panel">
+
+        <div class="section-heading">
+            BACKGROUND MUSIC
+        </div>
+
+        <div id="musicStatus" class="status">
+            No music loaded
+        </div>
+
+        <div class="controls">
+
+            <button id="playMusic" class="primary">
+                ▶ PLAY MUSIC
+            </button>
+
+            <button id="nextMusic">
+                NEXT TRACK
+            </button>
+
+        </div>
+
+        <div class="volume-row">
+            <label for="musicVolume">Music volume</label>
+            <input type="range"
+                   id="musicVolume"
+                   min="0"
+                   max="100"
+                   value="55">
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <div class="section-heading">
+            UNIT ACTIVATION
+        </div>
+
+        <div id="unitGrid" class="unit-grid">
+            Loading units...
+        </div>
+
+        <div class="hint">
+            Tap a unit to play a random voice line.
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <div class="section-heading">
+            AUDIO SETTINGS
+        </div>
+
+        <div class="volume-row">
+            <label for="voiceVolume">Voice volume</label>
+            <input type="range"
+                   id="voiceVolume"
+                   min="0"
+                   max="100"
+                   value="90">
+        </div>
+
+        <button id="stopAll" class="stop">
+            ■ STOP ALL AUDIO
+        </button>
+
+    </section>
+
+</main>
+
+<footer>
+    STARCRAFT TABLETOP SOUND SYSTEM
+</footer>
+<section class="panel">
+    <div class="section-heading">LOCAL AUDIO LIBRARY</div>
+
+    <div id="importStatus" class="status">
+        No library imported yet.
+    </div>
+
+    <input
+        type="file"
+        id="libraryImport"
+        accept=".zip,application/zip"
+        hidden
+    >
+
+    <button
+        class="primary"
+        style="width:100%"
+        onclick="document.getElementById('libraryImport').click()">
+        IMPORT AUDIO LIBRARY
+    </button>
+</section>
+<script src="./jszip.min.js"></script>
+<script src="./app.js"></script>
+
+</body>
+</html>

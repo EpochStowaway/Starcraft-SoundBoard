@@ -1,0 +1,12 @@
+
+{
+  "name": "StarCraft Tabletop Soundboard",
+  "short_name": "StarCraft",
+  "description": "Offline StarCraft tabletop audio soundboard",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111820",
+  "theme_color": "#111820",
+  "orientation": "portrait"
+}
